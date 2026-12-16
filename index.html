@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Ha Giang EV Trip 2026</title>
+<meta name="claude:search" content="Ứng dụng sổ tay du lịch trên điện thoại cho một chuyến ô tô điện 4 ngày qua cung đường đèo vùng núi phía Bắc Việt Nam. Có lịch trình dạng dòng thời gian, bản đồ hành trình, danh sách homestay, trạm sạc xe điện, thời tiết, checklist hành lý, chia chi phí và nhật ký ảnh. Giao diện xanh rêu và vàng nắng, giống một travel companion app.">
+<meta name="theme-color" content="#24361f">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="HG EV Trip">
+<link rel="manifest" href="manifest.json">
+<link rel="apple-touch-icon" href="icon-180.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top" id="top">
+  <span class="brand">Hà Giang EV Trip</span>
+  <span class="net" id="net"></span>
+  <button class="icon-btn" id="themeBtn" aria-label="Đổi chế độ sáng tối"></button>
+</header>
+<main id="view" tabindex="-1"><p class="loading">Đang mở sổ tay chuyến đi…</p></main>
+<div class="sheet" id="sheet" hidden><div class="sheet-card" role="dialog" aria-modal="true" id="sheetCard"></div></div>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<nav class="tabs" id="tabs" aria-label="Điều hướng chính"></nav>
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
