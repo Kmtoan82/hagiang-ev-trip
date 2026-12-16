@@ -17,24 +17,24 @@ window.PLACES = {
   tq:      {n:'TP Tuyên Quang', type:'city', ll:[21.8237,105.2140], q:'Tuyên Quang'},
   vq:      {n:'Việt Quang', type:'city', ll:[22.4147,104.8088], q:'Việt Quang, Bắc Quang'},
   hg:      {n:'TP Hà Giang', type:'city', ll:[22.8233,104.9836], q:'Thành phố Hà Giang'},
-  km0:     {n:'Cột mốc Km0 Hà Giang', type:'sight', ll:[22.8236,104.9840], q:'Cột mốc Km0 Hà Giang', img:'hg'},
-  nuicam:  {n:'Núi Cấm', type:'sight', ll:[22.8270,104.9700], q:'Núi Cấm Hà Giang', img:'hg'},
-  bacsum:  {n:'Dốc Bắc Sum', type:'sight', ll:[22.9790,104.9900], q:'Dốc Bắc Sum', img:'quanba'},
+  km0:     {n:'Cột mốc Km0 Hà Giang', type:'sight', ll:[22.8236,104.9840], q:'Cột mốc Km0 Hà Giang'},
+  nuicam:  {n:'Núi Cấm', type:'sight', ll:[22.8270,104.9700], q:'Núi Cấm Hà Giang'},
+  bacsum:  {n:'Dốc Bắc Sum', type:'sight', ll:[22.9790,104.9900], q:'Dốc Bắc Sum'},
   quanba:  {n:'Cổng trời Quản Bạ & Núi đôi Cô Tiên', type:'sight', ll:[23.0665,104.9980], q:'Cổng trời Quản Bạ', img:'quanba'},
-  rungthong:{n:'Rừng thông Yên Minh', type:'sight', ll:[23.0960,105.0950], q:'Rừng thông Yên Minh', img:'road'},
-  yenminh: {n:'Yên Minh', type:'city', ll:[23.1205,105.1420], q:'Yên Minh, Hà Giang', img:'road'},
-  pao:     {n:'Thung lũng Sủng Là – Nhà của Pao', type:'sight', ll:[23.2337,105.2442], q:'Nhà của Pao Sủng Là', img:'dongvan'},
+  rungthong:{n:'Rừng thông Yên Minh', type:'sight', ll:[23.0960,105.0950], q:'Rừng thông Yên Minh'},
+  yenminh: {n:'Yên Minh', type:'city', ll:[23.1205,105.1420], q:'Yên Minh, Hà Giang'},
+  pao:     {n:'Thung lũng Sủng Là – Nhà của Pao', type:'sight', ll:[23.2337,105.2442], q:'Nhà của Pao Sủng Là'},
   vuong:   {n:'Dinh thự họ Vương (Sà Phìn)', type:'sight', ll:[23.2563,105.2621], q:'Dinh thự họ Vương', img:'saphin'},
-  lungcu:  {n:'Cột cờ Lũng Cú', type:'sight', ll:[23.3640,105.3163], q:'Cột cờ Lũng Cú', img:'lungcu'},
-  lolo:    {n:'Làng Lô Lô Chải', type:'sight', ll:[23.3605,105.3195], q:'Lô Lô Chải', img:'lungcu2'},
+  lungcu:  {n:'Cột cờ Lũng Cú', type:'sight', ll:[23.3640,105.3163], q:'Cột cờ Lũng Cú', img:'lungcu2'},
+  lolo:    {n:'Làng Lô Lô Chải', type:'sight', ll:[23.3605,105.3195], q:'Lô Lô Chải'},
   dongvan: {n:'Phố cổ Đồng Văn', type:'sight', ll:[23.2777,105.3618], q:'Phố cổ Đồng Văn', img:'dongvan'},
   mapileng:{n:'Đèo Mã Pì Lèng', type:'sight', ll:[23.2400,105.4035], q:'Đèo Mã Pì Lèng', img:'mapileng'},
   tusan:   {n:'Sông Nho Quế – bến thuyền Tu Sản', type:'sight', ll:[23.2264,105.4096], q:'Bến thuyền sông Nho Quế Tu Sản', img:'nhoque'},
   meovac:  {n:'Mèo Vạc', type:'city', ll:[23.1610,105.4083], q:'Mèo Vạc, Hà Giang', img:'meovac'},
-  mauduc:  {n:'Mậu Duệ', type:'sight', ll:[23.0700,105.2350], q:'Mậu Duệ, Yên Minh', img:'road'}
+  mauduc:  {n:'Mậu Duệ', type:'sight', ll:[23.0700,105.2350], q:'Mậu Duệ, Yên Minh'}
 };
 
-// Ảnh: Wikimedia Commons, giấy phép mở. Ghi nguồn bắt buộc.
+// Ảnh: Wikimedia Commons, giấy phép mở. Ghi nguồn bắt buộc. Chỉ gắn ảnh cho đúng địa danh trong ảnh; điểm nào chưa có ảnh đúng thì để trống.
 window.IMAGES = {
   hero:     {f:'Mã Pí Lèng Pass, Vietnam.jpg', a:'Hoach Le Dinh', l:'CC0', u:'https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/M%C3%A3_P%C3%AD_L%C3%A8ng_Pass%2C_Vietnam.jpg/960px-M%C3%A3_P%C3%AD_L%C3%A8ng_Pass%2C_Vietnam.jpg'},
   mapileng: {f:'Mountain road at Mã Pí Lèng Pass, Hà Giang Province, Vietnam.jpg', a:'Khánh Hmoong', l:'CC BY 2.0', u:'https://upload.wikimedia.org/wikipedia/commons/thumb/0/0f/Mountain_road_at_M%C3%A3_P%C3%AD_L%C3%A8ng_Pass%2C_H%C3%A0_Giang_Province%2C_Vietnam.jpg/960px-Mountain_road_at_M%C3%A3_P%C3%AD_L%C3%A8ng_Pass%2C_H%C3%A0_Giang_Province%2C_Vietnam.jpg'},
@@ -96,24 +96,24 @@ window.STAYS = [
   {night:1, key:'langtay', area:'TP Hà Giang', items:[
     {n:'Làng Tày Homestay', addr:'Đường K8, thôn Tiến Thắng (xã Phương Thiện cũ), Hà Giang', phone:'0914 843 659', fb:'https://www.facebook.com/TourtrainghiemHaGiang', web:'http://www.langtayhomstay.com', maps:'Làng Tày Homestay Hà Giang', book:'https://www.tripadvisor.com.vn/Hotel_Review-g1544599-d12410513-Reviews-Lang_Tay_Homestay-Ha_Giang_Ha_Giang_Province.html',
      facts:['Nhà sàn Tày, cách trung tâm khoảng 2,5 km (Tripadvisor)','Sân vườn, BBQ: theo mô tả tham khảo','Chỗ đỗ ô tô: chưa xác minh'],
-     price:'Chưa xác minh', src:'Số điện thoại theo vietsensetravel.com và bài đăng Facebook của homestay', img:'hg'}
+     price:'Chưa xác minh', src:'Số điện thoại theo vietsensetravel.com và bài đăng Facebook của homestay'}
   ]},
   {night:2, key:'lolo', area:'Lô Lô Chải (Lũng Cú)', items:[
     {n:'Lolo Village Homestay', addr:'Thôn Lô Lô Chải, Lũng Cú, Đồng Văn', phone:'0862 667 887', phone2:'0915 635 969', fb:'https://www.facebook.com/lolovillage1123/', maps:'Lolo Village Homestay Lô Lô Chải', book:'https://toplisthagiang.com/en/stays/lolo-village-homestay',
-     facts:['Phòng 2, 3 và 4 người (theo bản kế hoạch)'], price:'800.000–1.000.000 ₫ (tham khảo, chưa xác minh)', src:'Số 0862 667 887 theo fanpage; số thứ hai theo toplisthagiang.com', img:'lungcu2'},
+     facts:['Phòng 2, 3 và 4 người (theo bản kế hoạch)'], price:'800.000–1.000.000 ₫ (tham khảo, chưa xác minh)', src:'Số 0862 667 887 theo fanpage; số thứ hai theo toplisthagiang.com'},
     {n:'Nhà của Nhím', addr:'Lô Lô Chải, Lũng Cú, cách Cột cờ khoảng 50 m', phone:'0978 562 731', fb:'https://www.facebook.com/nhacuanhimlolochai/', maps:'Nhà của Nhím Lô Lô Chải', book:'https://lolochaihagiang.vn/homestay-nha-cua-nhim-lua-chon-xung-dang-voi-gia-tien-nhat-tai-lo-lo-chai/',
-     facts:['Fanpage ghi số này là Zalo duy nhất','Wi-Fi, đỗ xe miễn phí: theo bản kế hoạch, chưa xác minh'], price:'Chưa xác minh', src:'Số điện thoại theo fanpage của homestay', img:'lungcu2'},
+     facts:['Fanpage ghi số này là Zalo duy nhất','Wi-Fi, đỗ xe miễn phí: theo bản kế hoạch, chưa xác minh'], price:'Chưa xác minh', src:'Số điện thoại theo fanpage của homestay'},
     {n:'Bụi Homestay Đồng Văn (dự phòng)', addr:'Gần cổng chào thị trấn Đồng Văn, cách trung tâm khoảng 2,6 km', phone:'', fb:'https://www.facebook.com/buihomestaydongvan/', maps:'Bụi Homestay Đồng Văn', book:'https://www.agoda.com/vi-vn/bui-homestay-dong-van-h30966787/hotel/dong-van-vn.html',
-     facts:['Số điện thoại: chưa xác minh, hãy nhắn qua fanpage'], price:'Chưa xác minh', src:'Vị trí theo digiticket.vn', img:'dongvan'}
+     facts:['Số điện thoại: chưa xác minh, hãy nhắn qua fanpage'], price:'Chưa xác minh', src:'Vị trí theo digiticket.vn'}
   ]},
   {night:3, key:'meovac', area:'Mèo Vạc', items:[
     {n:'Giấc Xưa Homestay', addr:'Số 43, Tổ 1, trung tâm thị trấn Mèo Vạc', phone:'', fb:'https://www.facebook.com/Giacxuameovac', web:'https://giacxua.com', mapsUrl:'https://maps.app.goo.gl/xeD97wJgv4sp1X7k8', book:'https://giacxua.com/#booking-search-bar',
      facts:['Thuê trọn nhà gỗ 4 phòng, tối đa 8 khách: hợp với nhóm 4 người','Đỗ xe miễn phí theo website','Không có máy sưởi điện; có chăn bông dày','Nhà vệ sinh và tắm nóng dùng chung'],
-     price:'Phòng đôi 272.000–400.000 ₫; trọn nhà 1.088.000–1.280.000 ₫/đêm (website, 16/12/2026, chưa gồm thuế)', src:'Website chính thức giacxua.com', img:'meovac'},
+     price:'Phòng đôi 272.000–400.000 ₫; trọn nhà 1.088.000–1.280.000 ₫/đêm (website, 16/12/2026, chưa gồm thuế)', src:'Website chính thức giacxua.com'},
     {n:"O'Chau Meo Vac Homestay", addr:"Nhà A3, khu A, làng H'Mông Pả Vi (thôn Pả Vi Hạ), Mèo Vạc", phone:'0393 825 389', fb:'https://www.facebook.com/p/OChau-Meo-Vac-Homestay-100057551594627/', maps:"O'Chau Meo Vac Homestay", book:'https://www.booking.com/hotel/vn/meo-vac-o-39-chau-boutique-homestay.vi.html',
-     facts:['Cách thị trấn Mèo Vạc vài km, trên đường từ Mã Pì Lèng xuống','Có nhà hàng, Wi-Fi (Booking.com)'], price:'Chưa xác minh', src:'Số điện thoại và địa chỉ theo fanpage', img:'mapileng'},
+     facts:['Cách thị trấn Mèo Vạc vài km, trên đường từ Mã Pì Lèng xuống','Có nhà hàng, Wi-Fi (Booking.com)'], price:'Chưa xác minh', src:'Số điện thoại và địa chỉ theo fanpage'},
     {n:'Xúa Vừ Homestay', addr:'Đường 4C, Mèo Vạc', phone:'', maps:'Xúa Vừ Homestay Mèo Vạc', book:'https://www.booking.com/hotel/vn/xua-vu-homestay.vi.html',
-     facts:['Phòng nhìn ra núi, vườn, Wi-Fi (Booking.com)','Số điện thoại: chưa xác minh'], price:'Chưa xác minh', src:'Địa chỉ theo Tripadvisor', img:'meovac'}
+     facts:['Phòng nhìn ra núi, vườn, Wi-Fi (Booking.com)','Số điện thoại: chưa xác minh'], price:'Chưa xác minh', src:'Địa chỉ theo Tripadvisor'}
   ]}
 ];
 

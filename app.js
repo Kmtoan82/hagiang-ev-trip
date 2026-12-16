@@ -229,7 +229,7 @@ function renderStay() {
   view.innerHTML = `<h2>Khách sạn & homestay</h2>
   <div class="warn" style="border-color:var(--sun);background:color-mix(in srgb,var(--sun) 18%,var(--card))"><b>Nhớ xác nhận khi đặt:</b> chỗ đỗ xe cho VinFast VF8, phòng cho 4 người (2 giường đôi), máy sưởi hoặc chăn điện. Ngân sách dưới 2.000.000 ₫/đêm cho 4 người.</div>
   ${S.map(g => `<h2>Đêm ${g.night} · ${esc(g.area)}</h2><div class="stack">${g.items.map(h => `
-   <article class="card stay-card"><div class="media">${img(h.img)}${credit(h.img)}</div><div class="body">
+   <article class="card stay-card">${h.img ? `<div class="media">${img(h.img)}${credit(h.img)}</div>` : ''}<div class="body">
     <h3>${esc(h.n)}</h3><p class="mute small">${esc(h.addr)}</p>
     <p>${h.phone ? `<b>${esc(h.phone)}</b>${h.phone2 ? ' · ' + esc(h.phone2) : ''}` : '<span class="tag unv">Số điện thoại chưa xác minh</span>'}</p>
     <ul class="clean small">${h.facts.map(f => `<li>${esc(f)}</li>`).join('')}</ul>
